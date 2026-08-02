@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:57:28.085Z",
+  "updated_at": "2026-08-02T05:57:50.267Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -111,6 +111,28 @@
       "sha256": "60bb5d5902590143e8b42ae4c0e8b6de7b971d9f37a82861911bbc82e35bcc3c",
       "size": 2955,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/operations-engineer-v0.1.0/operations-engineer-0.1.0.tar.gz"
+    },
+    {
+      "slug": "product-manager",
+      "version": "0.1.0",
+      "name": "Product Manager",
+      "name_zh": "产品经理",
+      "description": "Turns ambiguous customer needs into prioritized product decisions, clear specifications, acceptance criteria, and measurable outcomes.",
+      "description_zh": "把模糊需求转化为有优先级的产品决策、清晰规格、验收标准和可衡量结果。",
+      "tags": [
+        "product",
+        "requirements",
+        "roadmap"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "fd04ce7abb311361c8e9319a586ce9f584fa89300f1495408aebdfde5bf020e1",
+      "size": 3663,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/product-manager-v0.1.0/product-manager-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
