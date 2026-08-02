@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:01:52.017Z",
+  "updated_at": "2026-08-02T06:02:22.457Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -265,6 +265,28 @@
       "sha256": "8407c742fdfae803a57d4cb2b8657771fc0f3448503db9eeb92aaf78688a5acd",
       "size": 2126,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/test-coordinator-v0.1.0/test-coordinator-0.1.0.tar.gz"
+    },
+    {
+      "slug": "token-optimizer",
+      "version": "0.1.0",
+      "name": "Token Optimizer",
+      "name_zh": "Token优化师",
+      "description": "Improves agent prompts and context usage while preserving required meaning, safety constraints, and verifiable outcomes.",
+      "description_zh": "优化 Agent 提示词与上下文使用，在保留必要语义、安全边界和可验证结果的同时降低 Token 消耗。",
+      "tags": [
+        "tokens",
+        "prompt",
+        "optimization"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "a7f9e0f703352aacf5b44a5da8d18514b6b703fbb5eb73caae84af7f9476a8a0",
+      "size": 3053,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/token-optimizer-v0.1.0/token-optimizer-0.1.0.tar.gz"
     }
   ]
 }
