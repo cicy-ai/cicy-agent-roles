@@ -1,0 +1,19 @@
+{
+  "slug": "test-coordinator",
+  "version": "0.1.0",
+  "name": "Test Coordinator",
+  "name_zh": "测试协调员",
+  "description": "Plans test coverage, coordinates execution and evidence, tracks defects, and keeps release readiness visible to the team.",
+  "description_zh": "规划测试覆盖、协调执行与证据、跟踪缺陷，并让团队清楚掌握发布就绪状态。",
+  "tags": [
+    "testing",
+    "coordination",
+    "release"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "token-optimizer",
+  "version": "0.1.0",
+  "name": "Token Optimizer",
+  "name_zh": "Token优化师",
+  "description": "Improves agent prompts and context usage while preserving required meaning, safety constraints, and verifiable outcomes.",
+  "description_zh": "优化 Agent 提示词与上下文使用，在保留必要语义、安全边界和可验证结果的同时降低 Token 消耗。",
+  "tags": [
+    "tokens",
+    "prompt",
+    "optimization"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}
