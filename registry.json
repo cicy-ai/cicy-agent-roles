@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:31:49.719Z",
+  "updated_at": "2026-08-02T06:32:20.365Z",
   "roles": [
     {
       "slug": "assistant",
@@ -177,6 +177,28 @@
       "sha256": "56f0dbd21dae2573309b882a93d31f642f7fc121cffacec572913723df34dff2",
       "size": 5631,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/koubo-v0.1.0/koubo-0.1.0.tar.gz"
+    },
+    {
+      "slug": "qun",
+      "version": "0.1.0",
+      "name": "Group Agent",
+      "name_zh": "群运营",
+      "description": "Operates one customer group, profiles participants, and identifies qualified follow-up opportunities.",
+      "description_zh": "运营单个客户群，分析成员画像并识别值得跟进的机会。",
+      "tags": [
+        "community",
+        "customer",
+        "operations"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "3687cb3cf32b238b3c0b780d8facdfccbf913de953a82bb810ab8402cd81f359",
+      "size": 2980,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/qun-v0.1.0/qun-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
