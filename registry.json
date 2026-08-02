@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T09:18:36.990Z",
+  "updated_at": "2026-08-02T09:19:18.143Z",
   "roles": [
     {
       "slug": "assistant",
@@ -20,8 +20,8 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "1b22fac4242874086a17dbd223abce524542839fb3fba9cd14bd0cbc6b418d3e",
-      "size": 2070,
+      "sha256": "b03dd050e022d2dc9a17725d5692dba9e41281c52fb380376adc7e96aaf28abd",
+      "size": 1580,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/assistant-v0.1.1/assistant-0.1.1.tar.gz"
     },
     {
