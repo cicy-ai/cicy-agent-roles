@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T09:21:03.426Z",
+  "updated_at": "2026-08-02T09:21:29.977Z",
   "roles": [
     {
       "slug": "assistant",
@@ -108,8 +108,8 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "a892ed1f8cfe6457d8f9ca0ec1041cecab5d234554b07f5c80e730d8af941755",
-      "size": 4166,
+      "sha256": "82437a92cfba68930d8b7acc2348860366a103fec92715cc72cce668ae9d8fcf",
+      "size": 3669,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/koubo-v0.1.1/koubo-0.1.1.tar.gz"
     }
   ]
