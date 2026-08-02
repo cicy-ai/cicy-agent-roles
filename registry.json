@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:28:58.732Z",
+  "updated_at": "2026-08-02T06:29:29.611Z",
   "roles": [
     {
       "slug": "assistant",
@@ -45,6 +45,28 @@
       "sha256": "daba8b593e3c51ed5e95a9f1e01cc396bb87f9df12194b627c68d60e1a367980",
       "size": 9925,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/audit-policy-specialist-v0.1.0/audit-policy-specialist-0.1.0.tar.gz"
+    },
+    {
+      "slug": "desktop-assist",
+      "version": "0.1.0",
+      "name": "Desktop Assistant",
+      "name_zh": "桌面助手",
+      "description": "Helps operate desktop applications, find local information, and run machine tasks safely.",
+      "description_zh": "协助操作桌面应用、查找本地信息并安全执行机器任务。",
+      "tags": [
+        "desktop",
+        "automation",
+        "assistant"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "2328cf4313119ade2b315a37fb18b3299d3cfc3bd2469df7b376ba7f3e00300f",
+      "size": 2165,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/desktop-assist-v0.1.0/desktop-assist-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
