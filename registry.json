@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:29:55.907Z",
+  "updated_at": "2026-08-02T06:30:24.875Z",
   "roles": [
     {
       "slug": "assistant",
@@ -89,6 +89,28 @@
       "sha256": "612e06c36a1f5fa43413e80d59b0164ab88be123218defbd06d1acf1f13e9fc2",
       "size": 6685,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/hub-coordinator-v0.1.0/hub-coordinator-0.1.0.tar.gz"
+    },
+    {
+      "slug": "kefu-zhuguan",
+      "version": "0.1.0",
+      "name": "CS Supervisor",
+      "name_zh": "客服主管",
+      "description": "Supervises customer agents, tracks pipelines, routes follow-ups, and summarizes deal progress.",
+      "description_zh": "管理客户 Agent、跟踪漏斗、分派跟进并汇总成交进展。",
+      "tags": [
+        "customer",
+        "supervisor",
+        "sales"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "1dbaad313c449570729ed6330748b9ceb0735eb84a13c10a9c3bb5103ed79a53",
+      "size": 4637,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kefu-zhuguan-v0.1.0/kefu-zhuguan-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
