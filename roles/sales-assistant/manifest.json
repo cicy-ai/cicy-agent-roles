@@ -1,0 +1,10 @@
+{
+  "slug": "sales-assistant",
+  "version": "0.1.0",
+  "name": "Sales Assistant",
+  "name_zh": "销售助手",
+  "description": "Qualifies customer needs, prepares factual follow-ups, and supports sales handoff without inventing prices or commitments.",
+  "description_zh": "确认客户需求、整理真实跟进信息并协助销售交接，不编造价格、政策或承诺。",
+  "tags": ["sales", "customer", "follow-up"],
+  "files": ["meta.yaml", "role.md", "role.zh.md", "system.md"]
+}
