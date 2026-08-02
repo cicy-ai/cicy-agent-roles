@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T09:19:18.143Z",
+  "updated_at": "2026-08-02T09:20:00.004Z",
   "roles": [
     {
       "slug": "assistant",
@@ -42,8 +42,8 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "631912738ac071668a96472d64a9ca241db1c31b92ad4a0834835a333457ab34",
-      "size": 3215,
+      "sha256": "181cd237b5fab41eb7cf6bdb635adc8ee6612c8a03d25c62b38a3469a282d9e6",
+      "size": 2731,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/audit-policy-specialist-v0.1.1/audit-policy-specialist-0.1.1.tar.gz"
     },
     {
