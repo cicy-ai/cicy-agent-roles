@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T09:20:00.004Z",
+  "updated_at": "2026-08-02T09:20:30.784Z",
   "roles": [
     {
       "slug": "assistant",
@@ -64,8 +64,8 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "2052b13388efff3697fb13234d36c728a23f0b80627dc5970cecb00d38ab64c2",
-      "size": 2012,
+      "sha256": "079df4be8a119bc7f5d3c1ad6b6e3f7e4b0d25ef02563cf0642c6cbb29f821bb",
+      "size": 1525,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/desktop-assist-v0.1.1/desktop-assist-0.1.1.tar.gz"
     },
     {
