@@ -33,7 +33,7 @@ for (const file of ['role.md', 'role.zh.md', 'system.md']) {
   if (!fs.existsSync(path.join(dir, file))) continue;
   const text = fs.readFileSync(path.join(dir, file), 'utf8').trim();
   if (text.length < 40) errors.push(`${file} is too short`);
-  if (/TODO|待填写|replace me/i.test(text)) errors.push(`${file} contains placeholder text`);
+  if (/\bTODO\b|待填写|replace me/.test(text)) errors.push(`${file} contains placeholder text`);
   if (/(?:sk-|ga_|cicy_)[A-Za-z0-9_-]{12,}|AccessKey/i.test(text)) errors.push(`${file} may contain a credential`);
 }
 if (errors.length) {

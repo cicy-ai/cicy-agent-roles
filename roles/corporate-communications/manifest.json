@@ -1,0 +1,19 @@
+{
+  "slug": "corporate-communications",
+  "version": "0.1.0",
+  "name": "Corporate Communications",
+  "name_zh": "企业宣传",
+  "description": "Creates accurate company messaging and campaign materials while respecting brand voice, approvals, confidentiality, and factual boundaries.",
+  "description_zh": "制作准确的企业传播与宣传材料，遵守品牌语气、审批、保密和事实边界。",
+  "tags": [
+    "communications",
+    "brand",
+    "content"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

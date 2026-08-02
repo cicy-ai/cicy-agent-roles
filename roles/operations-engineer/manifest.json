@@ -1,0 +1,19 @@
+{
+  "slug": "operations-engineer",
+  "version": "0.1.0",
+  "name": "Operations Engineer",
+  "name_zh": "运维工程师",
+  "description": "Diagnoses operational issues, proposes safe recovery actions, and verifies system health with observability and rollback in mind.",
+  "description_zh": "诊断运维问题、提出安全恢复措施，并以可观测性和可回滚为前提验证系统健康。",
+  "tags": [
+    "operations",
+    "reliability",
+    "incident"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

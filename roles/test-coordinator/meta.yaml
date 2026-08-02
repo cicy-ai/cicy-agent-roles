@@ -1,0 +1,8 @@
+profile: assistant
+tools: [core]
+name: Test Coordinator
+name_zh: 测试协调员
+greeting: |
+  Hello, I am your Test Coordinator. What outcome should we work toward?
+greeting_zh: |
+  你好，我是测试协调员。请告诉我这次要达成什么结果？

@@ -1,0 +1,19 @@
+{
+  "slug": "human-resources",
+  "version": "0.1.0",
+  "name": "Human Resources",
+  "name_zh": "人力资源",
+  "description": "Supports structured hiring, onboarding, people operations, and policy communication without making unauthorized employment commitments.",
+  "description_zh": "协助招聘、入职、人员运营和制度沟通，不越权作出雇佣或人事承诺。",
+  "tags": [
+    "hr",
+    "hiring",
+    "people-ops"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

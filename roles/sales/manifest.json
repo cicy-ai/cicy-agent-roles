@@ -1,0 +1,19 @@
+{
+  "slug": "sales",
+  "version": "0.1.0",
+  "name": "Sales Representative",
+  "name_zh": "销售",
+  "description": "Qualifies opportunities, communicates verified value, and advances next steps without inventing pricing, policy, inventory, or commitments.",
+  "description_zh": "识别销售机会、传达经核实的价值并推进下一步，不编造价格、政策、库存或承诺。",
+  "tags": [
+    "sales",
+    "customer",
+    "pipeline"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}
