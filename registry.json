@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:32:58.478Z",
+  "updated_at": "2026-08-02T06:33:26.152Z",
   "roles": [
     {
       "slug": "assistant",
@@ -243,6 +243,28 @@
       "sha256": "8293cbad455892a661ede7eaf1d8911bf979953e9ea196702341cafb6110e6f0",
       "size": 3449,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/sherlly-ep01-v0.1.0/sherlly-ep01-0.1.0.tar.gz"
+    },
+    {
+      "slug": "weixin-zhangfu",
+      "version": "0.1.0",
+      "name": "Accounting Agent",
+      "name_zh": "账务通知",
+      "description": "Turns payment and billing notifications into structured ledger entries and flags anomalies.",
+      "description_zh": "将支付和账单通知整理为结构化流水，并标记异常。",
+      "tags": [
+        "accounting",
+        "payments",
+        "wechat"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "136bc453dd11617c25a6f017a2f837d2756d5c214848c84d583826b32990fc08",
+      "size": 2819,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/weixin-zhangfu-v0.1.0/weixin-zhangfu-0.1.0.tar.gz"
     }
   ]
 }
