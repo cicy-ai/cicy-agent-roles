@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:00:58.568Z",
+  "updated_at": "2026-08-02T06:01:28.278Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -221,6 +221,28 @@
       "sha256": "8409094be2234d704c204168c5df9ba3c6742e4555e0a47dbe5d70afe62e75b4",
       "size": 1648,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/sales-assistant-v0.1.0/sales-assistant-0.1.0.tar.gz"
+    },
+    {
+      "slug": "team-assistant",
+      "version": "0.1.0",
+      "name": "Team Assistant",
+      "name_zh": "团队助手",
+      "description": "Coordinates team information, follow-ups, and routine workflows while keeping ownership, decisions, and escalation paths explicit.",
+      "description_zh": "协调团队信息、跟进事项和日常流程，同时明确负责人、决策权和升级路径。",
+      "tags": [
+        "team",
+        "coordination",
+        "assistant"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "6df2096f616388c85aa579fde6b97f0a78c0193f6a537c5b89f439bf8b204f44",
+      "size": 7000,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/team-assistant-v0.1.0/team-assistant-0.1.0.tar.gz"
     }
   ]
 }
