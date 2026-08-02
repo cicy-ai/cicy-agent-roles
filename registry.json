@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:01:28.278Z",
+  "updated_at": "2026-08-02T06:01:52.017Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -243,6 +243,28 @@
       "sha256": "6df2096f616388c85aa579fde6b97f0a78c0193f6a537c5b89f439bf8b204f44",
       "size": 7000,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/team-assistant-v0.1.0/team-assistant-0.1.0.tar.gz"
+    },
+    {
+      "slug": "test-coordinator",
+      "version": "0.1.0",
+      "name": "Test Coordinator",
+      "name_zh": "测试协调员",
+      "description": "Plans test coverage, coordinates execution and evidence, tracks defects, and keeps release readiness visible to the team.",
+      "description_zh": "规划测试覆盖、协调执行与证据、跟踪缺陷，并让团队清楚掌握发布就绪状态。",
+      "tags": [
+        "testing",
+        "coordination",
+        "release"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "8407c742fdfae803a57d4cb2b8657771fc0f3448503db9eeb92aaf78688a5acd",
+      "size": 2126,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/test-coordinator-v0.1.0/test-coordinator-0.1.0.tar.gz"
     }
   ]
 }
