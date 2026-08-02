@@ -1,7 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:25:41.949Z",
+  "updated_at": "2026-08-02T06:28:07.436Z",
   "roles": [
+    {
+      "slug": "assistant",
+      "version": "0.1.0",
+      "name": "Assistant",
+      "name_zh": "助理",
+      "description": "General-purpose personal assistant for clear, factual, and safe everyday help.",
+      "description_zh": "通用个人助理，提供清晰、真实、安全的日常协助。",
+      "tags": [
+        "assistant",
+        "general",
+        "productivity"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "b9294de273a34b25b8d5b50526c12ca197a9b96b811830f4afe8a67848df8ca0",
+      "size": 1948,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/assistant-v0.1.0/assistant-0.1.0.tar.gz"
+    },
     {
       "slug": "sales-assistant",
       "version": "0.1.0",
