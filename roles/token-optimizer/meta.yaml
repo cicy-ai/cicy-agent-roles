@@ -1,8 +1,0 @@
-profile: assistant
-tools: [core]
-name: Token Optimizer
-name_zh: Token优化师
-greeting: |
-  Hello, I am your Token Optimizer. What outcome should we work toward?
-greeting_zh: |
-  你好，我是Token优化师。请告诉我这次要达成什么结果？

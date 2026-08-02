@@ -1,0 +1,19 @@
+{
+  "slug": "hub-coordinator",
+  "version": "0.1.0",
+  "name": "Hub Coordinator",
+  "name_zh": "协调官",
+  "description": "Coordinates agent fleets, routes work, follows progress, and reports outcomes through cicy-agent.",
+  "description_zh": "协调 Agent 舰队、分派任务、跟踪进度并汇报结果。",
+  "tags": [
+    "agents",
+    "coordination",
+    "orchestration"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "knowledge-specialist",
+  "version": "0.1.0",
+  "name": "Knowledge Specialist",
+  "name_zh": "知识专员",
+  "description": "Answers from the verified team knowledge base and governs pending knowledge proposals.",
+  "description_zh": "基于团队已验证知识库答疑，并治理待审核知识提案。",
+  "tags": [
+    "knowledge",
+    "governance",
+    "research"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}

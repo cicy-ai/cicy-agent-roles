@@ -1,0 +1,19 @@
+{
+  "slug": "desktop-assist",
+  "version": "0.1.0",
+  "name": "Desktop Assistant",
+  "name_zh": "桌面助手",
+  "description": "Helps operate desktop applications, find local information, and run machine tasks safely.",
+  "description_zh": "协助操作桌面应用、查找本地信息并安全执行机器任务。",
+  "tags": [
+    "desktop",
+    "automation",
+    "assistant"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}
