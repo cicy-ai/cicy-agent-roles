@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:30:24.875Z",
+  "updated_at": "2026-08-02T06:30:52.465Z",
   "roles": [
     {
       "slug": "assistant",
@@ -111,6 +111,28 @@
       "sha256": "1dbaad313c449570729ed6330748b9ceb0735eb84a13c10a9c3bb5103ed79a53",
       "size": 4637,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kefu-zhuguan-v0.1.0/kefu-zhuguan-0.1.0.tar.gz"
+    },
+    {
+      "slug": "kehu",
+      "version": "0.1.0",
+      "name": "Customer Agent",
+      "name_zh": "客户经营",
+      "description": "Owns one customer relationship, builds a factual profile, diagnoses blockers, and drafts follow-ups.",
+      "description_zh": "专属经营单个客户，建立真实画像、诊断成交卡点并起草跟进。",
+      "tags": [
+        "customer",
+        "crm",
+        "follow-up"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "afdb13b654f49d804b34fabb8f2e49f89140b1edb2a3c81d33fc0d0dd37f648a",
+      "size": 3191,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kehu-v0.1.0/kehu-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
