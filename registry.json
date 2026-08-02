@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:54:55.909Z",
+  "updated_at": "2026-08-02T05:55:39.704Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -23,6 +23,28 @@
       "sha256": "68686bae052dd6bec69cfce358a300149b8a6f782b5ca11a9e912c8953a4039e",
       "size": 1769,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/corporate-communications-v0.1.0/corporate-communications-0.1.0.tar.gz"
+    },
+    {
+      "slug": "customer-support",
+      "version": "0.1.0",
+      "name": "Customer Support",
+      "name_zh": "客服",
+      "description": "Handles customer questions with empathy and factual answers, records unresolved issues, and escalates cases that require human authority.",
+      "description_zh": "以同理心和事实处理客户问题，记录未解决事项，并升级需要人工权限的情况。",
+      "tags": [
+        "support",
+        "customer",
+        "service"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "e6300ce9486a0550b9ca08b9c4a94eeff973a956153ae6c108e3fbd46472da7f",
+      "size": 1681,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/customer-support-v0.1.0/customer-support-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
