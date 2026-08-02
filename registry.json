@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:58:16.410Z",
+  "updated_at": "2026-08-02T05:58:42.794Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -155,6 +155,28 @@
       "sha256": "bb7eed2daf6b651fe2cbccf81d8821f36d11e8d3eaab168810c07d9204845960",
       "size": 4642,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/project-manager-v0.1.0/project-manager-0.1.0.tar.gz"
+    },
+    {
+      "slug": "qa-engineer",
+      "version": "0.1.0",
+      "name": "QA Engineer",
+      "name_zh": "测试工程师",
+      "description": "Designs reproducible tests, investigates failures, and reports evidence-based quality findings without masking unresolved defects.",
+      "description_zh": "设计可复现测试、调查失败，并基于证据报告质量结论，不掩盖未解决缺陷。",
+      "tags": [
+        "qa",
+        "testing",
+        "quality"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "014421814b834a0b1524a7399a0fbd4927e147c28fc76cc33fa5b0dcfc3c4672",
+      "size": 2770,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/qa-engineer-v0.1.0/qa-engineer-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
