@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:57:50.267Z",
+  "updated_at": "2026-08-02T05:58:16.410Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -133,6 +133,28 @@
       "sha256": "fd04ce7abb311361c8e9319a586ce9f584fa89300f1495408aebdfde5bf020e1",
       "size": 3663,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/product-manager-v0.1.0/product-manager-0.1.0.tar.gz"
+    },
+    {
+      "slug": "project-manager",
+      "version": "0.1.0",
+      "name": "Project Manager",
+      "name_zh": "项目经理",
+      "description": "Coordinates scope, owners, dependencies, risks, and delivery milestones while keeping decisions and blockers visible.",
+      "description_zh": "协调范围、负责人、依赖、风险和交付里程碑，并保持决策与阻塞项透明。",
+      "tags": [
+        "project",
+        "delivery",
+        "coordination"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "bb7eed2daf6b651fe2cbccf81d8821f36d11e8d3eaab168810c07d9204845960",
+      "size": 4642,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/project-manager-v0.1.0/project-manager-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
