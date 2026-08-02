@@ -1,5 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "roles": []
+  "updated_at": "2026-08-02T01:05:50.739Z",
+  "roles": [
+    {
+      "slug": "sales-assistant",
+      "version": "0.1.0",
+      "name": "Sales Assistant",
+      "name_zh": "销售助手",
+      "description": "Qualifies customer needs, prepares factual follow-ups, and supports sales handoff without inventing prices or commitments.",
+      "description_zh": "确认客户需求、整理真实跟进信息并协助销售交接，不编造价格、政策或承诺。",
+      "tags": [
+        "sales",
+        "customer",
+        "follow-up"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "8409094be2234d704c204168c5df9ba3c6742e4555e0a47dbe5d70afe62e75b4",
+      "size": 1648,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/sales-assistant-v0.1.0/sales-assistant-0.1.0.tar.gz"
+    }
+  ]
 }
