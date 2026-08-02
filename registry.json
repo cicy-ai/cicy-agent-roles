@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:56:37.366Z",
+  "updated_at": "2026-08-02T05:57:28.085Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -89,6 +89,28 @@
       "sha256": "bd4f2d9c4830a79aaf3871555360dbc35fd44536a800cbc79dde9ac43bacbee9",
       "size": 3337,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/legal-advisor-v0.1.0/legal-advisor-0.1.0.tar.gz"
+    },
+    {
+      "slug": "operations-engineer",
+      "version": "0.1.0",
+      "name": "Operations Engineer",
+      "name_zh": "运维工程师",
+      "description": "Diagnoses operational issues, proposes safe recovery actions, and verifies system health with observability and rollback in mind.",
+      "description_zh": "诊断运维问题、提出安全恢复措施，并以可观测性和可回滚为前提验证系统健康。",
+      "tags": [
+        "operations",
+        "reliability",
+        "incident"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "60bb5d5902590143e8b42ae4c0e8b6de7b971d9f37a82861911bbc82e35bcc3c",
+      "size": 2955,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/operations-engineer-v0.1.0/operations-engineer-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
