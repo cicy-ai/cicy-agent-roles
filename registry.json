@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:30:52.465Z",
+  "updated_at": "2026-08-02T06:31:21.536Z",
   "roles": [
     {
       "slug": "assistant",
@@ -133,6 +133,28 @@
       "sha256": "afdb13b654f49d804b34fabb8f2e49f89140b1edb2a3c81d33fc0d0dd37f648a",
       "size": 3191,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kehu-v0.1.0/kehu-0.1.0.tar.gz"
+    },
+    {
+      "slug": "knowledge-specialist",
+      "version": "0.1.0",
+      "name": "Knowledge Specialist",
+      "name_zh": "知识专员",
+      "description": "Answers from the verified team knowledge base and governs pending knowledge proposals.",
+      "description_zh": "基于团队已验证知识库答疑，并治理待审核知识提案。",
+      "tags": [
+        "knowledge",
+        "governance",
+        "research"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "e0b5db7e0dad7434f0da3c34b55b784d1378ad47fd47b2f6a52e2ee34682888e",
+      "size": 11411,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/knowledge-specialist-v0.1.0/knowledge-specialist-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
