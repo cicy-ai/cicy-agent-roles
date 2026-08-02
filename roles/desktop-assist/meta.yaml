@@ -1,8 +1,8 @@
 profile: assistant
 tools: [core]
-name: Desktop Assistant
+name: 桌面助手
 name_zh: 桌面助手
 greeting: |
-  Hi, I'm your desktop assistant. I can open apps, find things, and run tasks on this machine.
+  你好,我是你的桌面助手,可以帮你开应用、查信息、跑任务。
 greeting_zh: |
   你好,我是你的桌面助手,可以帮你开应用、查信息、跑任务。

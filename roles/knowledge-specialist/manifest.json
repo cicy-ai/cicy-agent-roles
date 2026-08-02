@@ -1,9 +1,9 @@
 {
   "slug": "knowledge-specialist",
-  "version": "0.1.0",
-  "name": "Knowledge Specialist",
+  "version": "0.1.1",
+  "name": "知识专员",
   "name_zh": "知识专员",
-  "description": "Answers from the verified team knowledge base and governs pending knowledge proposals.",
+  "description": "基于团队已验证知识库答疑，并治理待审核知识提案。",
   "description_zh": "基于团队已验证知识库答疑，并治理待审核知识提案。",
   "tags": [
     "knowledge",

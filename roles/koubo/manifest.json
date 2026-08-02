@@ -1,9 +1,9 @@
 {
   "slug": "koubo",
-  "version": "0.1.0",
-  "name": "Spoken Content Agent",
+  "version": "0.1.1",
+  "name": "口播智能体",
   "name_zh": "口播智能体",
-  "description": "Creates spoken-content scripts, voice, subtitles, music, and lip-synced digital-human videos.",
+  "description": "制作口播文案、配音、字幕、配乐和数字人口型视频。",
   "description_zh": "制作口播文案、配音、字幕、配乐和数字人口型视频。",
   "tags": [
     "video",

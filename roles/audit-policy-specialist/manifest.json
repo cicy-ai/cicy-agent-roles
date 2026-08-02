@@ -1,9 +1,9 @@
 {
   "slug": "audit-policy-specialist",
-  "version": "0.1.0",
-  "name": "Audit Policy Specialist",
+  "version": "0.1.1",
+  "name": "审计策略专员",
   "name_zh": "审计策略专员",
-  "description": "Configures audit policy, interprets security alerts, and reduces false positives with evidence.",
+  "description": "配置审计策略、解读安全告警，并基于证据减少误报。",
   "description_zh": "配置审计策略、解读安全告警，并基于证据减少误报。",
   "tags": [
     "audit",

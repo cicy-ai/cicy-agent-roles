@@ -1,9 +1,9 @@
 {
   "slug": "assistant",
-  "version": "0.1.0",
-  "name": "Assistant",
+  "version": "0.1.1",
+  "name": "助理",
   "name_zh": "助理",
-  "description": "General-purpose personal assistant for clear, factual, and safe everyday help.",
+  "description": "通用个人助理，提供清晰、真实、安全的日常协助。",
   "description_zh": "通用个人助理，提供清晰、真实、安全的日常协助。",
   "tags": [
     "assistant",

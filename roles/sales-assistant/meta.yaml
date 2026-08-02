@@ -1,8 +1,0 @@
-profile: assistant
-tools: [core]
-name: Sales Assistant
-name_zh: 销售助手
-greeting: |
-  Hi, tell me which customer or opportunity needs follow-up.
-greeting_zh: |
-  你好，请告诉我需要跟进的客户或销售机会。

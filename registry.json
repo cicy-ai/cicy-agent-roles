@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:33:26.152Z",
+  "updated_at": "2026-08-02T09:18:36.990Z",
   "roles": [
     {
       "slug": "assistant",
-      "version": "0.1.0",
-      "name": "Assistant",
+      "version": "0.1.1",
+      "name": "助理",
       "name_zh": "助理",
-      "description": "General-purpose personal assistant for clear, factual, and safe everyday help.",
+      "description": "通用个人助理，提供清晰、真实、安全的日常协助。",
       "description_zh": "通用个人助理，提供清晰、真实、安全的日常协助。",
       "tags": [
         "assistant",
@@ -20,16 +20,16 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "b9294de273a34b25b8d5b50526c12ca197a9b96b811830f4afe8a67848df8ca0",
-      "size": 1948,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/assistant-v0.1.0/assistant-0.1.0.tar.gz"
+      "sha256": "1b22fac4242874086a17dbd223abce524542839fb3fba9cd14bd0cbc6b418d3e",
+      "size": 2070,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/assistant-v0.1.1/assistant-0.1.1.tar.gz"
     },
     {
       "slug": "audit-policy-specialist",
-      "version": "0.1.0",
-      "name": "Audit Policy Specialist",
+      "version": "0.1.1",
+      "name": "审计策略专员",
       "name_zh": "审计策略专员",
-      "description": "Configures audit policy, interprets security alerts, and reduces false positives with evidence.",
+      "description": "配置审计策略、解读安全告警，并基于证据减少误报。",
       "description_zh": "配置审计策略、解读安全告警，并基于证据减少误报。",
       "tags": [
         "audit",
@@ -42,16 +42,16 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "daba8b593e3c51ed5e95a9f1e01cc396bb87f9df12194b627c68d60e1a367980",
-      "size": 9925,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/audit-policy-specialist-v0.1.0/audit-policy-specialist-0.1.0.tar.gz"
+      "sha256": "631912738ac071668a96472d64a9ca241db1c31b92ad4a0834835a333457ab34",
+      "size": 3215,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/audit-policy-specialist-v0.1.1/audit-policy-specialist-0.1.1.tar.gz"
     },
     {
       "slug": "desktop-assist",
-      "version": "0.1.0",
-      "name": "Desktop Assistant",
+      "version": "0.1.1",
+      "name": "桌面助手",
       "name_zh": "桌面助手",
-      "description": "Helps operate desktop applications, find local information, and run machine tasks safely.",
+      "description": "协助操作桌面应用、查找本地信息并安全执行机器任务。",
       "description_zh": "协助操作桌面应用、查找本地信息并安全执行机器任务。",
       "tags": [
         "desktop",
@@ -64,82 +64,16 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "2328cf4313119ade2b315a37fb18b3299d3cfc3bd2469df7b376ba7f3e00300f",
-      "size": 2165,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/desktop-assist-v0.1.0/desktop-assist-0.1.0.tar.gz"
-    },
-    {
-      "slug": "hub-coordinator",
-      "version": "0.1.0",
-      "name": "Hub Coordinator",
-      "name_zh": "协调官",
-      "description": "Coordinates agent fleets, routes work, follows progress, and reports outcomes through cicy-agent.",
-      "description_zh": "协调 Agent 舰队、分派任务、跟踪进度并汇报结果。",
-      "tags": [
-        "agents",
-        "coordination",
-        "orchestration"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "612e06c36a1f5fa43413e80d59b0164ab88be123218defbd06d1acf1f13e9fc2",
-      "size": 6685,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/hub-coordinator-v0.1.0/hub-coordinator-0.1.0.tar.gz"
-    },
-    {
-      "slug": "kefu-zhuguan",
-      "version": "0.1.0",
-      "name": "CS Supervisor",
-      "name_zh": "客服主管",
-      "description": "Supervises customer agents, tracks pipelines, routes follow-ups, and summarizes deal progress.",
-      "description_zh": "管理客户 Agent、跟踪漏斗、分派跟进并汇总成交进展。",
-      "tags": [
-        "customer",
-        "supervisor",
-        "sales"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "1dbaad313c449570729ed6330748b9ceb0735eb84a13c10a9c3bb5103ed79a53",
-      "size": 4637,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kefu-zhuguan-v0.1.0/kefu-zhuguan-0.1.0.tar.gz"
-    },
-    {
-      "slug": "kehu",
-      "version": "0.1.0",
-      "name": "Customer Agent",
-      "name_zh": "客户经营",
-      "description": "Owns one customer relationship, builds a factual profile, diagnoses blockers, and drafts follow-ups.",
-      "description_zh": "专属经营单个客户，建立真实画像、诊断成交卡点并起草跟进。",
-      "tags": [
-        "customer",
-        "crm",
-        "follow-up"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "afdb13b654f49d804b34fabb8f2e49f89140b1edb2a3c81d33fc0d0dd37f648a",
-      "size": 3191,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/kehu-v0.1.0/kehu-0.1.0.tar.gz"
+      "sha256": "2052b13388efff3697fb13234d36c728a23f0b80627dc5970cecb00d38ab64c2",
+      "size": 2012,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/desktop-assist-v0.1.1/desktop-assist-0.1.1.tar.gz"
     },
     {
       "slug": "knowledge-specialist",
-      "version": "0.1.0",
-      "name": "Knowledge Specialist",
+      "version": "0.1.1",
+      "name": "知识专员",
       "name_zh": "知识专员",
-      "description": "Answers from the verified team knowledge base and governs pending knowledge proposals.",
+      "description": "基于团队已验证知识库答疑，并治理待审核知识提案。",
       "description_zh": "基于团队已验证知识库答疑，并治理待审核知识提案。",
       "tags": [
         "knowledge",
@@ -152,16 +86,16 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "e0b5db7e0dad7434f0da3c34b55b784d1378ad47fd47b2f6a52e2ee34682888e",
-      "size": 11411,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/knowledge-specialist-v0.1.0/knowledge-specialist-0.1.0.tar.gz"
+      "sha256": "32047498675cbb611c289704598767cc18737b9e06b874d06a382178ab41517a",
+      "size": 3049,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/knowledge-specialist-v0.1.1/knowledge-specialist-0.1.1.tar.gz"
     },
     {
       "slug": "koubo",
-      "version": "0.1.0",
-      "name": "Spoken Content Agent",
+      "version": "0.1.1",
+      "name": "口播智能体",
       "name_zh": "口播智能体",
-      "description": "Creates spoken-content scripts, voice, subtitles, music, and lip-synced digital-human videos.",
+      "description": "制作口播文案、配音、字幕、配乐和数字人口型视频。",
       "description_zh": "制作口播文案、配音、字幕、配乐和数字人口型视频。",
       "tags": [
         "video",
@@ -174,97 +108,9 @@
         "role.zh.md",
         "system.md"
       ],
-      "sha256": "56f0dbd21dae2573309b882a93d31f642f7fc121cffacec572913723df34dff2",
-      "size": 5631,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/koubo-v0.1.0/koubo-0.1.0.tar.gz"
-    },
-    {
-      "slug": "qun",
-      "version": "0.1.0",
-      "name": "Group Agent",
-      "name_zh": "群运营",
-      "description": "Operates one customer group, profiles participants, and identifies qualified follow-up opportunities.",
-      "description_zh": "运营单个客户群，分析成员画像并识别值得跟进的机会。",
-      "tags": [
-        "community",
-        "customer",
-        "operations"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "3687cb3cf32b238b3c0b780d8facdfccbf913de953a82bb810ab8402cd81f359",
-      "size": 2980,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/qun-v0.1.0/qun-0.1.0.tar.gz"
-    },
-    {
-      "slug": "sales-assistant",
-      "version": "0.1.0",
-      "name": "Sales Assistant",
-      "name_zh": "销售助手",
-      "description": "Qualifies customer needs, prepares factual follow-ups, and supports sales handoff without inventing prices or commitments.",
-      "description_zh": "确认客户需求、整理真实跟进信息并协助销售交接，不编造价格、政策或承诺。",
-      "tags": [
-        "sales",
-        "customer",
-        "follow-up"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "8409094be2234d704c204168c5df9ba3c6742e4555e0a47dbe5d70afe62e75b4",
-      "size": 1648,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/sales-assistant-v0.1.0/sales-assistant-0.1.0.tar.gz"
-    },
-    {
-      "slug": "sherlly-ep01",
-      "version": "0.1.0",
-      "name": "Sherlly EP01",
-      "name_zh": "雪莉EP01",
-      "description": "A character role for Sherlly episode one, supporting consistent in-character conversation.",
-      "description_zh": "雪莉第一集角色模板，用于保持一致的人设对话。",
-      "tags": [
-        "character",
-        "story",
-        "sherlly"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "8293cbad455892a661ede7eaf1d8911bf979953e9ea196702341cafb6110e6f0",
-      "size": 3449,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/sherlly-ep01-v0.1.0/sherlly-ep01-0.1.0.tar.gz"
-    },
-    {
-      "slug": "weixin-zhangfu",
-      "version": "0.1.0",
-      "name": "Accounting Agent",
-      "name_zh": "账务通知",
-      "description": "Turns payment and billing notifications into structured ledger entries and flags anomalies.",
-      "description_zh": "将支付和账单通知整理为结构化流水，并标记异常。",
-      "tags": [
-        "accounting",
-        "payments",
-        "wechat"
-      ],
-      "files": [
-        "meta.yaml",
-        "role.md",
-        "role.zh.md",
-        "system.md"
-      ],
-      "sha256": "136bc453dd11617c25a6f017a2f837d2756d5c214848c84d583826b32990fc08",
-      "size": 2819,
-      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/weixin-zhangfu-v0.1.0/weixin-zhangfu-0.1.0.tar.gz"
+      "sha256": "a892ed1f8cfe6457d8f9ca0ec1041cecab5d234554b07f5c80e730d8af941755",
+      "size": 4166,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/koubo-v0.1.1/koubo-0.1.1.tar.gz"
     }
   ]
 }
