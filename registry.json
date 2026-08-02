@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T06:29:29.611Z",
+  "updated_at": "2026-08-02T06:29:55.907Z",
   "roles": [
     {
       "slug": "assistant",
@@ -67,6 +67,28 @@
       "sha256": "2328cf4313119ade2b315a37fb18b3299d3cfc3bd2469df7b376ba7f3e00300f",
       "size": 2165,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/desktop-assist-v0.1.0/desktop-assist-0.1.0.tar.gz"
+    },
+    {
+      "slug": "hub-coordinator",
+      "version": "0.1.0",
+      "name": "Hub Coordinator",
+      "name_zh": "协调官",
+      "description": "Coordinates agent fleets, routes work, follows progress, and reports outcomes through cicy-agent.",
+      "description_zh": "协调 Agent 舰队、分派任务、跟踪进度并汇报结果。",
+      "tags": [
+        "agents",
+        "coordination",
+        "orchestration"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "612e06c36a1f5fa43413e80d59b0164ab88be123218defbd06d1acf1f13e9fc2",
+      "size": 6685,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/hub-coordinator-v0.1.0/hub-coordinator-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
