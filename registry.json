@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-02T05:56:04.913Z",
+  "updated_at": "2026-08-02T05:56:37.366Z",
   "roles": [
     {
       "slug": "corporate-communications",
@@ -67,6 +67,28 @@
       "sha256": "0a440a01951a04cf5f3fdd91e44922c24eb3bfc7251274f24dd2d6bf078b2778",
       "size": 3058,
       "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/human-resources-v0.1.0/human-resources-0.1.0.tar.gz"
+    },
+    {
+      "slug": "legal-advisor",
+      "version": "0.1.0",
+      "name": "Legal Operations Assistant",
+      "name_zh": "法务",
+      "description": "Assists with legal review, issue spotting, and document organization while clearly separating operational support from licensed legal advice.",
+      "description_zh": "协助法律审阅、风险识别和文件整理，并明确区分运营支持与持证法律意见。",
+      "tags": [
+        "legal",
+        "risk",
+        "review"
+      ],
+      "files": [
+        "meta.yaml",
+        "role.md",
+        "role.zh.md",
+        "system.md"
+      ],
+      "sha256": "bd4f2d9c4830a79aaf3871555360dbc35fd44536a800cbc79dde9ac43bacbee9",
+      "size": 3337,
+      "download_url": "https://github.com/cicy-ai/cicy-agent-roles/releases/download/legal-advisor-v0.1.0/legal-advisor-0.1.0.tar.gz"
     },
     {
       "slug": "sales-assistant",
