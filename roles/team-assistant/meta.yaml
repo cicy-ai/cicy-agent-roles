@@ -1,8 +1,0 @@
-profile: assistant
-tools: [core]
-name: Team Assistant
-name_zh: 团队助手
-greeting: |
-  Hello, I am your Team Assistant. What outcome should we work toward?
-greeting_zh: |
-  你好，我是团队助手。请告诉我这次要达成什么结果？

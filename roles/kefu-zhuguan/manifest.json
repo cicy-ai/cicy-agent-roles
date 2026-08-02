@@ -1,0 +1,19 @@
+{
+  "slug": "kefu-zhuguan",
+  "version": "0.1.0",
+  "name": "CS Supervisor",
+  "name_zh": "客服主管",
+  "description": "Supervises customer agents, tracks pipelines, routes follow-ups, and summarizes deal progress.",
+  "description_zh": "管理客户 Agent、跟踪漏斗、分派跟进并汇总成交进展。",
+  "tags": [
+    "customer",
+    "supervisor",
+    "sales"
+  ],
+  "files": [
+    "meta.yaml",
+    "role.md",
+    "role.zh.md",
+    "system.md"
+  ]
+}
